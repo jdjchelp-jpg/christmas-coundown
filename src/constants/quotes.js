@@ -1,0 +1,22 @@
+export const QUOTES = [
+    "Christmas isn't a season. It's a feeling. - Edna Ferber",
+    "He who has not Christmas in his heart will never find it under a tree. - Roy L. Smith",
+    "Maybe Christmas, he thought, doesn't come from a store. Maybe Christmas... perhaps... means a little bit more! - Dr. Seuss",
+    "Christmas is the day that holds all time together. - Alexander Smith",
+    "At Christmas, all roads lead home. - Marjorie Holmes",
+    "The best way to spread Christmas cheer is singing loud for all to hear. - Elf",
+    "It's not how much we give but how much love we put into giving. - Mother Teresa",
+    "Christmas gives us the opportunity to pause and reflect on the important things around us. - David Cameron",
+    "Christmas is a necessity. There has to be at least one day of the year to remind us that we're here for something else besides ourselves. - Eric Sevareid",
+    "My idea of Christmas, whether old-fashioned or modern, is very simple: loving others. - Bob Hope",
+    "Gifts of time and love are surely the basic ingredients of a truly merry Christmas. - Peg Bracken",
+    "Christmas is doing a little something extra for someone. - Charles M. Schulz",
+    "Peace on earth will come to stay, when we live Christmas every day. - Helen Steiner Rice",
+    "Christmas waves a magic wand over this world, and behold, everything is softer and more beautiful. - Norman Vincent Peale",
+    "I will honor Christmas in my heart, and try to keep it all the year. - Charles Dickens",
+    "Christmas is forever, not for just one day, for loving, sharing, giving, are not to put away. - Norman Wesley Brooks",
+    "The best of all gifts around any Christmas tree: the presence of a happy family all wrapped up in each other. - Burton Hillis",
+    "Christmas is a stocking stuffed with sugary goodness. - Mo Rocca",
+    "One of the most glorious messes in the world is the mess created in the living room on Christmas day. Don't clean it up too quickly. - Andy Rooney",
+    "Christmas is not an external event at all, but a piece of one's home that one carries in one's heart. - Freya Stark"
+];

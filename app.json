@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.bluepeakcc.christmascountdown"
     },
     "web": {
       "output": "static",
@@ -38,11 +39,57 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "DayWidget",
+              "label": "Christmas Days",
+              "minWidth": "100dp",
+              "minHeight": "100dp",
+              "description": "Days until Christmas",
+              "previewImage": "./assets/images/icon.png"
+            },
+            {
+              "name": "DayHourWidget",
+              "label": "Days & Hours",
+              "minWidth": "200dp",
+              "minHeight": "100dp",
+              "description": "Days and Hours until Christmas",
+              "previewImage": "./assets/images/icon.png"
+            },
+            {
+              "name": "DayHourMinWidget",
+              "label": "Days, Hours, Mins",
+              "minWidth": "250dp",
+              "minHeight": "100dp",
+              "description": "Detailed countdown",
+              "previewImage": "./assets/images/icon.png"
+            },
+            {
+              "name": "FullCountdownWidget",
+              "label": "Full Countdown",
+              "minWidth": "300dp",
+              "minHeight": "100dp",
+              "description": "Full countdown with seconds",
+              "previewImage": "./assets/images/icon.png"
+            }
+          ]
+        }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7a37a35c-1804-498d-b632-a445dbcb5936"
+      }
+    },
+    "owner": "bluepeakcc"
   }
 }
